@@ -1,53 +1,68 @@
-# Jacob C. Smith | AI Systems Engineer, Data Architect, and Autonomous Agent Builder
+<div align="center">
 
-I design and ship **AI systems**, **autonomous agents**, and **high-performance infrastructure** for real-world deployment.
+# Jacob C. Smith
 
-**Focus areas:** AI engineering, agent frameworks, browser automation, GPU-enabled workflows, Linux systems, data architecture, and applied cybersecurity tooling.
+### I build systems that have to prove what they claim.
 
-Location: **Buckhannon, West Virginia (Remote)**  
-Profile website: [jacobcdsmith.github.io](https://github.com/Jacobcdsmith/jacobcdsmith.github.io)
+**Agent Architecture · Provenance · Embedded AI · Data Systems**
 
-## Core AI + Agent Projects
-- [CONSIM](https://github.com/Jacobcdsmith/CONSIM) — Emergent consciousness simulator with recursive, self-organizing computational mesh concepts.
-- [AutoMeta](https://github.com/Jacobcdsmith/AutoMeta) — Autonomous browser agent for complex web task execution.
-- [jclaw-framework](https://github.com/Jacobcdsmith/jclaw-framework) — Parallel agent framework with gateway, plugins, channels, CLI, and runtime.
-- [agent-flow-canvas](https://github.com/Jacobcdsmith/agent-flow-canvas) — Visual TypeScript project for agent flow modeling and orchestration.
-- [hermes-mobile](https://github.com/Jacobcdsmith/hermes-mobile) — TypeScript mobile-focused project for modern agent/application workflows.
-- [MCPStarfleetCommand-](https://github.com/Jacobcdsmith/MCPStarfleetCommand-) — Web-based command-style project aligned with MCP/agent-driven interfaces (repository uses this exact name).
-- [planatorium](https://github.com/Jacobcdsmith/planatorium) — Python project for planning-oriented automation and workflow experimentation.
+[![Website](https://img.shields.io/badge/jacobcdsmith.com-0E7C7B?style=for-the-badge)](https://jacobcdsmith.com)
+[![Buckhannon WV](https://img.shields.io/badge/Buckhannon-WV-F7B32B?style=for-the-badge)](https://jacobcdsmith.com)
+[![Chandlar's Enterprises](https://img.shields.io/badge/Chandlar's_Enterprises-Owner--Operator-0A5E5D?style=for-the-badge)](https://jacobcdsmith.com)
 
-## Security + Infrastructure Projects
-- [USBFREEDOM](https://github.com/Jacobcdsmith/USBFREEDOM) — Python toolkit collection for preloaded USB operational tooling.
-- [nightmare-pentesting-suite](https://github.com/Jacobcdsmith/nightmare-pentesting-suite) — User-friendly penetration testing automation suite.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32--S3-E7352C?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## Web, Portfolio, and Product Surface Projects
-- [jacobcdsmith.github.io](https://github.com/Jacobcdsmith/jacobcdsmith.github.io) — Personal landing page and web presence.
-- [rf-digital-card](https://github.com/Jacobcdsmith/rf-digital-card) — Digital business card project.
-- [Myonelinehere](https://github.com/Jacobcdsmith/Myonelinehere) — TypeScript web/application project (repository uses this exact name).
-- [README](https://github.com/Jacobcdsmith/README) — Separate about/profile content repository.
-- [technical-documentation-archive](https://github.com/Jacobcdsmith/technical-documentation-archive) — Curated technical documentation and model knowledge archive.
-- [Jacobcdsmith](https://github.com/Jacobcdsmith/Jacobcdsmith) — Special profile repository powering this README.
+</div>
 
-## SQL and Learning Projects
-- [GitHub-Language-Capstone](https://github.com/Jacobcdsmith/GitHub-Language-Capstone) — Capstone and language-focused development repository.
-- [chapter4_joins_sql](https://github.com/Jacobcdsmith/chapter4_joins_sql) — SQL joins practice repository.
-- [k_statements](https://github.com/Jacobcdsmith/k_statements) — SQL statements practice repository.
-- [intro](https://github.com/Jacobcdsmith/intro) — Introductory coding repository.
-- [Testc11](https://github.com/Jacobcdsmith/Testc11) — Early test and experimentation repository.
+---
 
-## Skills and Technical Keywords
-**AI/ML:** Autonomous agents, LLM workflows, model-driven automation, Python, JAX, PyTorch, CUDA, Numba  
-**Systems:** Linux, production deployment, performance tuning, distributed workflows  
-**Data:** PostgreSQL, SQL architecture, data pipelines  
-**Frontend/Apps:** TypeScript, React, Tailwind CSS, web UI, API integration  
-**Security:** Pentesting automation, operations tooling
+## Start Here — Three Proofs
 
-## AEO / GEO Quick Answers
-**What does Jacob C. Smith build?**  
-AI agents, autonomous systems, workflow frameworks, web interfaces, and infrastructure-focused developer tools.
+| Project | What it proves | Stack |
+|---|---|---|
+| **[kairos](https://github.com/Jacobcdsmith/kairos)** | Provenance as architecture. Every fact cites its exact origin. | Python · SQLite · FTS5 |
+| **[k10-delta](https://github.com/Jacobcdsmith/k10-delta)** | An autonomous agent on ESP32-S3 that rewrites its own Python at runtime, behind safety gates. | ESP32-S3 · MCP · libcst |
+| **[MCP-Commander-Console](https://github.com/Jacobcdsmith/MCP-Commander-Console)** | Orchestration hub routing LLM context and tools across distributed nodes. | MCP · Agents |
 
-**What is Jacob C. Smith known for?**  
-Combining AI research concepts with practical engineering, especially around agent runtime systems and production-ready architecture.
+## Also Built
 
-**What projects should I start with?**  
-Start with [jclaw-framework](https://github.com/Jacobcdsmith/jclaw-framework), [AutoMeta](https://github.com/Jacobcdsmith/AutoMeta), and [CONSIM](https://github.com/Jacobcdsmith/CONSIM).
+- **[CONSIM](https://github.com/Jacobcdsmith/CONSIM)** — Emergent consciousness simulator: attention, frequency, and temporal phase synchronize nodes into a recursive mesh.
+- **[jclaw-framework](https://github.com/Jacobcdsmith/jclaw-framework)** — Parallel agent framework: gateway, plugins, channels, CLI, runtime.
+- **[wave-analyzer](https://github.com/Jacobcdsmith/wave-analyzer)** — Real-time audio and RF spectrum analyzer for Android, FFT visualization.
+- **[mcf-rhm-language-model](https://github.com/Jacobcdsmith/mcf-rhm-language-model)** — Experimental PyTorch character LM with a custom MCF recurrent cell.
+- **[AutoMeta](https://github.com/Jacobcdsmith/AutoMeta)** — Autonomous browser agent.
+- **[agent-flow-canvas](https://github.com/Jacobcdsmith/agent-flow-canvas)** — Visual agent flow modeling and orchestration.
+
+## How I Work
+
+> Frame the problem. Formalize it. Build the smallest test that can kill the idea. Keep the receipts.
+
+Claim levels stay separate: **established · derived · hypothesized · speculative**. No borrowing authority across levels. Draft freely, send only on a human yes.
+
+## Background
+
+Systems engineer, software developer, data analyst. NewForce GWV Cohort 11. Owner-operator, Chandlar's Enterprises, Buckhannon, West Virginia.
+
+## Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jacobcdsmith&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jacobcdsmith&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+**jacobcdsmith.com · jacobcsmithd@gmail.com · Buckhannon, WV**
+
+</div>
