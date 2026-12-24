@@ -8,7 +8,7 @@
 
 [![Website](https://img.shields.io/badge/jacobcdsmith.com-0E7C7B?style=for-the-badge)](https://jacobcdsmith.com)
 [![Buckhannon WV](https://img.shields.io/badge/Buckhannon-WV-F7B32B?style=for-the-badge)](https://jacobcdsmith.com)
-[![Chandlar's Enterprises](https://img.shields.io/badge/Chandlar's_Enterprises-Owner--Operator-0A5E5D?style=for-the-badge)](https://jacobcdsmith.com)
+[![Chandlar's Enterprises](https://img.shields.io/badge/Chandlar's_Enterprises-Owner--Operator-0A5E5D?style=for-the-badge)](https://chandlarsenterprises.com)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -23,10 +23,11 @@
 
 ---
 
-## Start Here — Three Proofs
+## Start Here — Four Proofs
 
 | Project | What it proves | Stack |
 |---|---|---|
+| **[scrappy-office](https://github.com/Jacobcdsmith/scrappy-office)** | A pixel office on a Fire TV Stick where AI agents actually live: desks, lockers, balances. Remembering costs tokens, forgetting is free. Native MCP, 48 tools. | Android TV · MCP · Python |
 | **[kairos](https://github.com/Jacobcdsmith/kairos)** | Provenance as architecture. Every fact cites its exact origin. | Python · SQLite · FTS5 |
 | **[k10-delta](https://github.com/Jacobcdsmith/k10-delta)** | An autonomous agent on ESP32-S3 that rewrites its own Python at runtime, behind safety gates. | ESP32-S3 · MCP · libcst |
 | **[MCP-Commander-Console](https://github.com/Jacobcdsmith/MCP-Commander-Console)** | Orchestration hub routing LLM context and tools across distributed nodes. | MCP · Agents |
@@ -34,10 +35,8 @@
 ## Also Built
 
 - **[CONSIM](https://github.com/Jacobcdsmith/CONSIM)** — Emergent consciousness simulator: attention, frequency, and temporal phase synchronize nodes into a recursive mesh.
-- **[jclaw-framework](https://github.com/Jacobcdsmith/jclaw-framework)** — Parallel agent framework: gateway, plugins, channels, CLI, runtime.
 - **[wave-analyzer](https://github.com/Jacobcdsmith/wave-analyzer)** — Real-time audio and RF spectrum analyzer for Android, FFT visualization.
 - **[mcf-rhm-language-model](https://github.com/Jacobcdsmith/mcf-rhm-language-model)** — Experimental PyTorch character LM with a custom MCF recurrent cell.
-- **[AutoMeta](https://github.com/Jacobcdsmith/AutoMeta)** — Autonomous browser agent.
 - **[agent-flow-canvas](https://github.com/Jacobcdsmith/agent-flow-canvas)** — Visual agent flow modeling and orchestration.
 
 ## How I Work
@@ -48,7 +47,7 @@ Claim levels stay separate: **established · derived · hypothesized · speculat
 
 ## Background
 
-Systems engineer, software developer, data analyst. NewForce GWV Cohort 11. Owner-operator, Chandlar's Enterprises, Buckhannon, West Virginia.
+Systems engineer, software developer, data analyst. NewForce GWV Cohort 11. Owner-operator, [Chandlar's Enterprises](https://chandlarsenterprises.com), Buckhannon, West Virginia.
 
 ## Stats
 
@@ -63,6 +62,6 @@ Systems engineer, software developer, data analyst. NewForce GWV Cohort 11. Owne
 
 <div align="center">
 
-**jacobcdsmith.com · jacobcsmithd@gmail.com · Buckhannon, WV**
+**[jacobcdsmith.com](https://jacobcdsmith.com) · [chandlarsenterprises.com](https://chandlarsenterprises.com) · jacobcsmithd@gmail.com · Buckhannon, WV**
 
 </div>
